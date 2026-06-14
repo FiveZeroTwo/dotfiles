@@ -1,0 +1,11 @@
+# Never version secrets or machine-local state
+*.bak
+*.bak.*
+*_history
+*.log
+.DS_Store
+
+# Plugin/data dirs are re-fetched by bootstrap.sh, not versioned:
+#   ~/.config/zsh/plugins/   (git clones)
+#   ~/.config/tmux/plugins/  (TPM + catppuccin)
+#   ~/.local/share/nvim/     (lazy.nvim plugins, mason, parsers)
