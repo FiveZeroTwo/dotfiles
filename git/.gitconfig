@@ -1,0 +1,84 @@
+[user]
+	name = maciej
+	email = 59264461+FiveZeroTwo@users.noreply.github.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	pager = delta
+	editor = nvim
+
+[interactive]
+	diffFilter = delta --color-only
+
+[delta]
+	navigate = true
+	line-numbers = true
+	hyperlinks = true
+	features = catppuccin-mocha
+	syntax-theme = TwoDark
+
+; Catppuccin Mocha interface colors for delta
+[delta "catppuccin-mocha"]
+	dark = true
+	file-style = "#cdd6f4"
+	file-decoration-style = "#6c7086" ul
+	hunk-header-decoration-style = "#45475a" box ul
+	hunk-header-file-style = "#cdd6f4"
+	hunk-header-line-number-style = bold "#b4befe"
+	hunk-header-style = file line-number syntax
+	line-numbers-left-style = "#6c7086"
+	line-numbers-right-style = "#6c7086"
+	line-numbers-zero-style = "#6c7086"
+	line-numbers-minus-style = bold "#f38ba8"
+	line-numbers-plus-style = bold "#a6e3a1"
+	minus-style = syntax "#3a2a33"
+	minus-emph-style = bold syntax "#5c3a48"
+	plus-style = syntax "#2c3a30"
+	plus-emph-style = bold syntax "#3f5742"
+	zero-style = syntax
+	blue = "#89b4fa"
+
+[merge]
+	conflictstyle = zdiff3
+[diff]
+	colorMoved = default
+[pull]
+	rebase = true
+[push]
+	autoSetupRemote = true
+	default = simple
+[fetch]
+	prune = true
+[rebase]
+	autostash = true
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+
+[alias]
+	st = status -sb
+	co = checkout
+	sw = switch
+	br = branch
+	ci = commit
+	cm = commit -m
+	aa = add -A
+	amend = commit --amend --no-edit
+	unstage = reset HEAD --
+	undo = reset --soft HEAD~1
+	last = log -1 HEAD --stat
+	d = diff
+	dc = diff --cached
+	lg = log --graph --oneline --decorate --all
+	pushf = push --force-with-lease
+
+; --- preserved: gh CLI credential helper (lets git push to GitHub) ---
+[credential "https://github.com"]
+	helper =
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/usr/bin/gh auth git-credential

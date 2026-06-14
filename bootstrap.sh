@@ -7,7 +7,7 @@ echo "==> Installing system packages (apt)…"
 sudo apt-get update
 sudo apt-get install -y \
   zsh tmux stow git curl unzip build-essential \
-  fzf eza fd-find ripgrep \
+  fzf eza fd-find ripgrep git-delta gh \
   neovim golang-go
 
 echo "==> Installing Starship prompt (to ~/.local/bin)…"
@@ -43,7 +43,7 @@ mkdir -p "$HOME/.config/tmux/plugins"
 
 echo "==> Symlinking dotfiles with stow…"
 cd "$(dirname "$0")"
-stow --no-folding --target="$HOME" zsh starship alacritty nvim tmux
+stow --no-folding --target="$HOME" zsh starship alacritty nvim tmux git
 
 echo "==> Bootstrapping Neovim (plugins, parsers, LSP/DAP)…"
 nvim --headless "+Lazy! sync" +qa || true

@@ -11,6 +11,7 @@ My Linux setup — Catppuccin Mocha across the board, managed with [GNU Stow](ht
 | `zsh`       | `~/.zshrc` | Shell — autosuggestions, syntax highlighting, eza/fzf, aliases |
 | `nvim`      | `~/.config/nvim/` | Editor — lazy.nvim, treesitter, LSP (lua, go), DAP debugger, Catppuccin |
 | `tmux`      | `~/.config/tmux/` | Multiplexer (dormant) — Catppuccin status bar |
+| `git`       | `~/.gitconfig` | Catppuccin delta diffs, aliases, noreply email, gh credential helper |
 
 ## Fresh-machine install
 
